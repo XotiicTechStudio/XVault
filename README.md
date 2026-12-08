@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 · Free · by Xotiic Tech**
 
-[**⬇ Download the installer**](downloads/XVault_0.4.0_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.4.1_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -74,18 +74,18 @@ XVault doesn't need Node.js, Python or anything else. WebView2 is built into Win
 
 There is one file: the installer. Only the newest version is kept here; older versions can still be installed from **Updates → Version history** inside XVault.
 
-1. Download **[XVault_0.4.0_x64-setup.exe](downloads/XVault_0.4.0_x64-setup.exe)**.
+1. Download **[XVault_0.4.1_x64-setup.exe](downloads/XVault_0.4.1_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.4.0_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.4.1_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.4.0_x64-setup.exe` | `48AC2DBD059B995852D73A74E7053043D97A1FB3364AA71920B9F8EEAC092054` |
+| `XVault_0.4.1_x64-setup.exe` | `03243DA3FD714F29C9837AF37F8E95BF201E471087595DD0C52DCCB3ED621027` |
 
 ---
 
@@ -213,6 +213,22 @@ Claude doesn't build your whole game in one go. The **xvault-new-game** skill wo
 | 6 | **Test and improve** | After every change the **xvault-playtest** skill runs the game in Studio, reads errors, plays the loop, takes screenshots and fixes problems. It checks functionality, visuals, multiplayer, security, performance, mobile and regressions, and never says "works" without testing. |
 | 7 | **Save what works** | Progress, decisions and a checkpoint go to your vault. A technique that worked well can become a **skill proposal** (**xvault-workflow-memory**), which you approve or reject on the Skills page. Nothing is used until you approve it. |
 
+**Not starting from scratch.** Every new game (and **Add design kit** on an older one) gets, besides the `design/` docs:
+
+| Where | What |
+|---|---|
+| `CLAUDE.md` (game folder) | The game's own rules for Claude: what to read first, the quality bar, server checks, testing. |
+| `starter/src/shared/Theme.luau` | Every colour, font, size and animation timing in one place (filled from your art direction). |
+| `starter/src/client/UIKit.luau` | Styled buttons and panels with hover, press and open animations and sounds. |
+| `starter/src/client/VFX.luau` | Effects from templates, hit flash and camera shake, with a limit that protects phones. |
+| `starter/src/server/Net.luau` | Server remotes that check argument types and rate-limit spam before your code runs. |
+| `starter/studio/ApplyLighting.luau` | 5 lighting + post-processing presets, applied in one go. |
+| `PROJECTS/<Game>/` (vault) | Overview, Brief, TODO, Progress, **Playbook** (each stage with its skill and recipe), **Build Log** and **References**. |
+
+Claude places the starter modules in Studio and tests them before building on them. Only missing files are created.
+
+**Make it look high-end (Quality pack).** Once the loop works, say *"do a polish pass"*. The **xvault-polish-pass** skill plays the game, screenshots the same 6 views every time (spawn, play area, wide shot, the action, HUD, phone), scores lighting, materials, composition, assets, VFX, UI, audio and performance from 1 to 5, fixes the **lowest** area first with the matching skill, and shows you before/after. You have the final say on the look. The vault recipe is `WORKFLOWS/Polish Pass - High-End Look.md`.
+
 Just say *"make me a survival game"* and Claude starts at stage 1. Older games get the same `design/` folder with **Add design kit** on the Projects page; it only adds missing files, so your own docs are kept.
 
 ---
@@ -295,9 +311,9 @@ Your graph settings are remembered.
 
 ## Skills
 
-Skills are expert guides that Claude Code loads only when a task needs them. XVault comes with **29**:
+Skills are expert guides that Claude Code loads only when a task needs them. XVault comes with **34**:
 
-- **XVault's own (7)**:
+- **XVault's own (12)**:
   - **xvault-new-game**: the 7-stage design-first workflow ([details](#the-xvault-workflow)).
   - **xvault-art-director**: writes and enforces each game's art direction.
   - **xvault-blender-pipeline**: plan → model → UV → materials → rig → animate → export → check, with asset templates.
@@ -305,6 +321,12 @@ Skills are expert guides that Claude Code loads only when a task needs them. XVa
   - **xvault-workflow-memory**: turns techniques that worked into skill proposals for you to approve.
   - **xvault-checkpoint** saves your progress to the vault.
   - **xvault-blender-to-roblox** covers export → import → check.
+  - **Quality pack (5)**, for a polished, high-end look:
+    - **xvault-lighting-look**: lighting, sky, atmosphere and post-processing presets per style (bright stylized, golden hour, moody, night neon, fantasy), applied and checked in Studio.
+    - **xvault-materials-textures**: no more plain plastic. MaterialVariants, SurfaceAppearance PBR, Studio's AI texture and material tools, texture sizes for phones.
+    - **xvault-vfx-kit**: hit sparks, pickups, level-ups, dust, trails, screen shake and hit-stop, as one reusable client effect module with phone budgets. No gore.
+    - **xvault-ui-polish**: one theme and button/panel kit with hover and press animations, sounds, phone safe areas and a UI checklist.
+    - **xvault-polish-pass**: the screenshot review loop that scores the game and fixes the weakest part first.
 - **gamedev-skills (8, Apache-2.0)**: Luau, the Studio workflow, DataStores, networking and anti-exploit, UI, physics, characters, simulator economy.
 - **roblox-brain (14, MIT)**: building, monetization, NPC AI, animation and VFX, audio, camera, input, debugging, performance, security, a publish checklist, Studio MCP, Open Cloud and growth.
 
@@ -398,6 +420,11 @@ Only your *work context* moves. Credits, plans and usage limits belong to each a
 - *"Something's wrong: read the Studio output and fix it."*
 - *"Use the roblox-security skill to review my remotes."*
 - *"Model a low-poly crystal in Blender and bring it into Studio."*
+- *"Do a polish pass on the main area."*
+- *"Apply the golden hour lighting preset and show me before and after."*
+- *"Replace the plastic with stone and wood MaterialVariants that match the art direction."*
+- *"Add juice to the attack: hit sparks, a small shake and a sound."*
+- *"Make a UI kit from the art direction and restyle the shop with it."*
 - *"Save a checkpoint."*
 - *"continue"*
 
@@ -503,7 +530,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.4.0** · Made by Xotiic Tech
+**XVault 0.4.1** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude and Claude Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 

@@ -1,15 +1,22 @@
 {
-  "version": "0.4.0",
+  "version": "0.4.1",
   "date": "2026-12-08",
-  "notes": "XVault 0.4.0\n\n- Version history on the Updates page: read what every version added, or go back to an older one (checked the same way as updates).\n- Claude desktop app: pick it on AI helpers and XVault opens the app and copies your first message, instead of a terminal.\n- Get Claude ready (Setup): Claude reads your vault, checks its tools, saves an XVault memory (after asking) and asks what you want to make.\n- Set up this folder as my vault (Home): turns any empty folder into a full XVault vault with the Game Dev Guide, recipes, rules and checkpoint. Never overwrites.\n- How to use: clear step lists for \"I already have a game\" and \"Start from scratch\", plus your two folders explained.\n- Much more detailed README.",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.0_x64-setup.exe",
-  "sha256": "48AC2DBD059B995852D73A74E7053043D97A1FB3364AA71920B9F8EEAC092054",
+  "notes": "XVault 0.4.1\n\n- New games don't start from scratch: every game now gets a starter kit (its own CLAUDE.md rules, and starting modules for theme, UI kit with hover/press feel, effects and camera shake, safe server remotes with type checks and rate limits, and a lighting preset script) plus a vault Playbook, Build Log and References note.\n- Quality pack: five new skills that push Claude toward a polished, high-end look: lighting and post-processing presets, PBR materials and textures, a VFX kit, a UI polish kit, and a screenshot polish pass that scores the game and fixes the weakest parts first.\n- New vault recipe: Polish Pass (the screenshot review loop).\n- Updates: version history is built into the app, so every past version shows even before GitHub answers, and the check always gets the newest list from GitHub.\n- Updates: if GitHub hasn't caught up with the version you installed, XVault says so instead of calling the older one \"Newest\".\n- One installer download instead of many.",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.1_x64-setup.exe",
+  "sha256": "03243DA3FD714F29C9837AF37F8E95BF201E471087595DD0C52DCCB3ED621027",
   "history": [
+    {
+      "version": "0.4.1",
+      "date": "2026-12-08",
+      "notes": "XVault 0.4.1\n\n- New games don't start from scratch: every game now gets a starter kit (its own CLAUDE.md rules, and starting modules for theme, UI kit with hover/press feel, effects and camera shake, safe server remotes with type checks and rate limits, and a lighting preset script) plus a vault Playbook, Build Log and References note.\n- Quality pack: five new skills that push Claude toward a polished, high-end look: lighting and post-processing presets, PBR materials and textures, a VFX kit, a UI polish kit, and a screenshot polish pass that scores the game and fixes the weakest parts first.\n- New vault recipe: Polish Pass (the screenshot review loop).\n- Updates: version history is built into the app, so every past version shows even before GitHub answers, and the check always gets the newest list from GitHub.\n- Updates: if GitHub hasn't caught up with the version you installed, XVault says so instead of calling the older one \"Newest\".\n- One installer download instead of many.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.1_x64-setup.exe",
+      "sha256": "03243DA3FD714F29C9837AF37F8E95BF201E471087595DD0C52DCCB3ED621027"
+    },
     {
       "version": "0.4.0",
       "date": "2026-12-08",
       "notes": "XVault 0.4.0\n\n- Version history on the Updates page: read what every version added, or go back to an older one (checked the same way as updates).\n- Claude desktop app: pick it on AI helpers and XVault opens the app and copies your first message, instead of a terminal.\n- Get Claude ready (Setup): Claude reads your vault, checks its tools, saves an XVault memory (after asking) and asks what you want to make.\n- Set up this folder as my vault (Home): turns any empty folder into a full XVault vault with the Game Dev Guide, recipes, rules and checkpoint. Never overwrites.\n- How to use: clear step lists for \"I already have a game\" and \"Start from scratch\", plus your two folders explained.\n- Much more detailed README.",
-      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.0_x64-setup.exe",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/80a1082a5709970d15505977a55cf0bc0814a52e/downloads/XVault_0.4.0_x64-setup.exe",
       "sha256": "48AC2DBD059B995852D73A74E7053043D97A1FB3364AA71920B9F8EEAC092054"
     },
     {
