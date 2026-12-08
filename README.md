@@ -86,8 +86,8 @@ In PowerShell: `Get-FileHash .\XVault_0.1.0_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.1.0_x64-setup.exe` | `13FF9DB2161CCB25CAC4CDA037CC9CB1C7F40CFBBF20A129C4DAFCC7B3288C4B` |
-| `XVault-0.1.0-portable.exe` | `84C52369074F9DB624AE0B9ABA07E394A9A8A061DD3E5B1100E866CB08587A53` |
+| `XVault_0.1.0_x64-setup.exe` | `11EB9E3D40C4CA704B52CAE3DD5EB4D9035FB8A56FF349943C26E83649FC3F1D` |
+| `XVault-0.1.0-portable.exe` | `267137030C2797699249592F6B78E41BA672EB9102BDA999AF3CA0C8F41FE734` |
 
 ---
 
@@ -158,7 +158,7 @@ You're ready.
 |---|---|
 | **Skills** | The Roblox skill pack: read, add, update or remove ([details](#skills)). |
 | **Knowledge Vault** | A live graph of every note and link, like Obsidian's graph view ([details](#knowledge-vault-graph)). |
-| **Sessions** | Your latest checkpoint (`SESSIONS/Active.md`), **Continue in Claude**, and all earlier checkpoints to read. |
+| **Sessions** | Your latest checkpoint (`_XVault/SESSIONS/Active.md`), **Continue in Claude**, and all earlier checkpoints to read. |
 
 ### System
 | Page | What it does |
@@ -262,10 +262,10 @@ Keep Studio open with your place loaded while Claude works. Save your place firs
 
 ## Checkpoints, continue & switching accounts
 
-Claude keeps a **checkpoint** in your vault at `SESSIONS/Active.md`. It records the task, what's done, which files changed, decisions, problems, tests and the **next exact action**.
+Claude keeps a **checkpoint** in your vault at `_XVault/SESSIONS/Active.md`. It records the task, what's done, which files changed, decisions, problems, tests and the **next exact action**.
 
 - **Continue**: on Home, Sessions or Projects press **Continue**, or type `continue` in Claude. Claude reads the checkpoint and carries on.
-- **Earlier checkpoints** are kept in `SESSIONS/Archive` and listed on the Sessions page.
+- **Earlier checkpoints** are kept in `_XVault/SESSIONS/Archive` and listed on the Sessions page.
 
 **Running low on usage?** Use **Account Handoff**:
 1. **Save checkpoint with Claude**, *before* you run out. Claude reopens your latest conversation and writes the checkpoint.
