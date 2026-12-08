@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "date": "2026-12-07",
-  "notes": "XVault 0.3.0\n\n- One-click Connect Blender: XVault installs Blender Lab's official add-on and helper (checked against their fingerprints), adds it to Claude Code and opens Blender for you.\n- New AI helpers page: use Codex (ChatGPT), Gemini CLI or OpenCode (almost any AI, including free local models with Ollama or LM Studio) as well as Claude Code. Pick your main helper and give it Roblox Studio + Blender in one click.\n- Every AI follows the same vault rules and checkpoint.",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.3.0_x64-setup.exe",
-  "sha256": "7AE344CD057F1A2EA03675DA11CF665853DF488379E6ED85547611FCB185B6AE"
+  "version": "0.3.2",
+  "date": "2026-12-08",
+  "notes": "XVault 0.3.2\n\n- Setup now finds Git even when it is not on your PATH, and tells you how to fix PATH.\n- Home: the \"Next up\" reminder from your checkpoint is now one short sentence without stray Markdown marks.\n\nAlso in 0.3.0: one-click Connect Blender, and the AI helpers page (ChatGPT, Gemini, OpenCode and local models).",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.3.2_x64-setup.exe",
+  "sha256": "3BD318E60C06AE0F62C346735F4086BCB41DFDAD27305F35A3E8E859754C352E"
 }

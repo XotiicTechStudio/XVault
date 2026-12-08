@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 · Free · by Xotiic Tech**
 
-[**⬇ Download the installer**](downloads/XVault_0.3.0_x64-setup.exe) · [Portable .exe](downloads/XVault-0.3.0-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.3.2_x64-setup.exe) · [Portable .exe](downloads/XVault-0.3.2-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -74,23 +74,23 @@ XVault doesn't need Node.js, Python or anything else. WebView2 is built into Win
 
 ### Option A — Installer (recommended)
 
-1. Download **[XVault_0.3.0_x64-setup.exe](downloads/XVault_0.3.0_x64-setup.exe)**.
+1. Download **[XVault_0.3.2_x64-setup.exe](downloads/XVault_0.3.2_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
 ### Option B — Portable
 
-Download **[XVault-0.3.0-portable.exe](downloads/XVault-0.3.0-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
+Download **[XVault-0.3.2-portable.exe](downloads/XVault-0.3.2-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
 
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.3.0_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.3.2_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.3.0_x64-setup.exe` | `7AE344CD057F1A2EA03675DA11CF665853DF488379E6ED85547611FCB185B6AE` |
-| `XVault-0.3.0-portable.exe` | `1E3E8DC097A26DD67DF058A133A32D944E84DE76C0D914A6AFC651774DAAA6C3` |
+| `XVault_0.3.2_x64-setup.exe` | `3BD318E60C06AE0F62C346735F4086BCB41DFDAD27305F35A3E8E859754C352E` |
+| `XVault-0.3.2-portable.exe` | `D17A68948B9561AD135BAE0824EB257E8DD71A5039B4010F6AA92E19FAE4904E` |
 
 ---
 
@@ -434,7 +434,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.3.0** · Made by Xotiic Tech
+**XVault 0.3.2** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude and Claude Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 
