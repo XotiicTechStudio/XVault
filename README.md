@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 · Free · by Xotiic Tech**
 
-[**⬇ Download the installer**](downloads/XVault_0.1.0_x64-setup.exe) · [Portable .exe](downloads/XVault-0.1.0-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.2.0_x64-setup.exe) · [Portable .exe](downloads/XVault-0.2.0-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -21,18 +21,20 @@
 3. [Download & install](#download--install)
 4. [First-time setup (5 minutes)](#first-time-setup-5-minutes)
 5. [Make your first game](#make-your-first-game)
-6. [Every page explained](#every-page-explained)
-7. [Knowledge Vault graph](#knowledge-vault-graph)
-8. [Skills](#skills)
-9. [Connecting Roblox Studio](#connecting-roblox-studio)
-10. [Connecting Blender](#connecting-blender)
-11. [Checkpoints, continue & switching accounts](#checkpoints-continue--switching-accounts)
-12. [Things to say to Claude](#things-to-say-to-claude)
-13. [Safety & privacy](#safety--privacy)
-14. [Troubleshooting](#troubleshooting)
-15. [FAQ](#faq)
-16. [Uninstall](#uninstall)
-17. [Support](#support)
+6. [The XVault workflow (how Claude makes a game with you)](#the-xvault-workflow)
+7. [Every page explained](#every-page-explained)
+8. [Knowledge Vault graph](#knowledge-vault-graph)
+9. [Skills](#skills)
+10. [Connecting Roblox Studio](#connecting-roblox-studio)
+11. [Connecting Blender](#connecting-blender)
+12. [Checkpoints, continue & switching accounts](#checkpoints-continue--switching-accounts)
+13. [Things to say to Claude](#things-to-say-to-claude)
+14. [Updates & themes](#updates--themes)
+15. [Safety & privacy](#safety--privacy)
+16. [Troubleshooting](#troubleshooting)
+17. [FAQ](#faq)
+18. [Uninstall](#uninstall)
+19. [Support](#support)
 
 ---
 
@@ -71,23 +73,23 @@ XVault doesn't need Node.js, Python or anything else. WebView2 is built into Win
 
 ### Option A — Installer (recommended)
 
-1. Download **[XVault_0.1.0_x64-setup.exe](downloads/XVault_0.1.0_x64-setup.exe)**.
+1. Download **[XVault_0.2.0_x64-setup.exe](downloads/XVault_0.2.0_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
 ### Option B — Portable
 
-Download **[XVault-0.1.0-portable.exe](downloads/XVault-0.1.0-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
+Download **[XVault-0.2.0-portable.exe](downloads/XVault-0.2.0-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
 
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.1.0_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.2.0_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.1.0_x64-setup.exe` | `11EB9E3D40C4CA704B52CAE3DD5EB4D9035FB8A56FF349943C26E83649FC3F1D` |
-| `XVault-0.1.0-portable.exe` | `267137030C2797699249592F6B78E41BA672EB9102BDA999AF3CA0C8F41FE734` |
+| `XVault_0.2.0_x64-setup.exe` | `EE47552DF4DDBC85ABBE4A0A963095FB4CD0D8C5B3C89119E24373A2242E5AC6` |
+| `XVault-0.2.0-portable.exe` | `20821ACF2D740DE73405A552A0AC4E5E3EDF547E764A3BF78A748353D137D2B0` |
 
 ---
 
@@ -108,6 +110,8 @@ You're ready.
 
 ## Make your first game
 
+> **Already have a game?** Go to **Projects** and press **Find my games**. XVault looks in your Projects folder, Documents, Desktop, Downloads and your drives for Rojo projects and saved `.rbxl` / `.rbxlx` places, and lists them so you can add them with one click. It only reads folder names and changes nothing.
+
 1. Go to **New Game**.
 2. **Pick a starting point.** There are 12 ready-made genres: *Obby, Tycoon, Simulator, Tower Defense, Horror Escape, Adventure RPG, Racing, Arena Battle, Roleplay Town, Survival, Creature Collector, Puzzle Rooms*. You can also start from **My own idea**, or from a template you saved earlier.
 3. **Describe it.** Every box is pre-filled by the template; change anything:
@@ -120,17 +124,36 @@ You're ready.
 5. **Where & how.**
    - New folder or an existing project.
    - Code setup (Studio only, or Rojo).
-   - The first goal (e.g. *playable prototype*).
+   - The first step: **Design with Claude first** (recommended: Claude asks questions and plans the game with you before building) or **Build first playable now** (a short design, then a playable slice).
    - Which tools Claude may use: Studio, skills, web search, Blender, Ropilot. Each switch shows whether that tool is ready.
 6. **Check the brief.** The preview shows exactly what Claude will read. Press **Edit the text** to change it by hand.
 7. Press **Start project**. XVault:
    - creates the folder and writes `PROJECT_BRIEF.md` into it (an existing brief is never overwritten);
    - copies your references;
+   - adds the **design kit**: a `design/` folder (game brief, game design, gameplay loop, art direction, world, UI, technical architecture, asset list, roadmap, playtest checklist, decisions, progress) and `references/REFERENCES.md`;
    - adds notes to your vault under `PROJECTS/<name>/`: Brief, Overview, TODO and Progress;
    - opens **Claude Code** in the project, telling it to read the brief and start.
-8. In the Claude window, Claude plans first, then builds in small steps and tests in Studio as it goes. Answer its questions; it asks before publishing, buying, deleting or anything that can't be undone.
+8. In the Claude window, Claude follows [the XVault workflow](#the-xvault-workflow): design first, then a small polished slice, tested in Studio as it goes. Answer its questions; it asks before publishing, buying, deleting or anything that can't be undone.
 
 💡 **Save as my template** stores your current form, minus the links, so you can reuse it for your next game.
+
+---
+
+## The XVault workflow
+
+Claude doesn't build your whole game in one go. The **xvault-new-game** skill works in 7 stages, and after each one it shows you a short summary and **waits for your OK**:
+
+| # | Stage | What happens |
+|---|---|---|
+| 1 | **Understand the game** | Claude researches the genre and asks you short questions (audience, core loop, what makes it unique, progression, multiplayer, art style). Together you fill `GAME_BRIEF`, `GAME_DESIGN` and `GAMEPLAY_LOOP`. Nothing is built yet. |
+| 2 | **Pick the look** | Claude studies your references and writes `ART_DIRECTION.md`: mood, palette, shapes, materials, lighting and scale (the **xvault-art-director** skill). |
+| 3 | **Prepare** | It inspects your place or folder, plans the scripts and the server checks, lists the assets, and shows you what the first playable version will contain. |
+| 4 | **Make the assets** | Custom models go through the **xvault-blender-pipeline** skill (templates for characters, creatures, props, buildings, environment pieces and rigs), or clean placeholders if Blender isn't connected. |
+| 5 | **Build a vertical slice** | One small, complete, good-looking piece of the game: one area, the full loop, one menu flow. Then the game grows one roadmap stage at a time. |
+| 6 | **Test and improve** | After every change the **xvault-playtest** skill runs the game in Studio, reads errors, plays the loop, takes screenshots and fixes problems. It checks functionality, visuals, multiplayer, security, performance, mobile and regressions, and never says "works" without testing. |
+| 7 | **Save what works** | Progress, decisions and a checkpoint go to your vault. A technique that worked well can become a **skill proposal** (**xvault-workflow-memory**), which you approve or reject on the Skills page. Nothing is used until you approve it. |
+
+Just say *"make me a survival game"* and Claude starts at stage 1. Older games get the same `design/` folder with **Add design kit** on the Projects page; it only adds missing files, so your own docs are kept.
 
 ---
 
@@ -147,7 +170,7 @@ You're ready.
 | Page | What it does |
 |---|---|
 | **New Game** | Templates, the game form, references, brief preview and **Start project** ([details](#make-your-first-game)). |
-| **Projects** | Every game in one card: its code folder and its vault notes together, with TODO progress. **Start Claude**, **Continue**, open the folder, or open the notes in Obsidian. Setup buttons add missing pieces (link a code folder elsewhere on your PC, add vault notes, add a `CLAUDE.md`). They never replace files that already exist. |
+| **Projects** | Every game in one card: its code folder and its vault notes together, with TODO progress and a plain-English **Next step**. **Find my games** looks for the Roblox games already on your PC. **Start Claude**, **Continue**, open the folder, or open the notes in Obsidian. Setup buttons add missing pieces (link a code folder elsewhere on your PC, add vault notes, add a `CLAUDE.md`, add the design kit). They never replace files that already exist. |
 | **Claude Code** | Version, account and plan; start Claude in the vault or any project; continue from the last checkpoint. |
 | **Roblox Studio** | Whether Studio is open and whether Claude can reach it, plus how to connect. |
 | **Blender** | Whether Blender is installed and connected, a **Set up with Claude** button, an asset checklist (Blender → Roblox), and ideas to ask Claude. |
@@ -156,7 +179,7 @@ You're ready.
 ### Knowledge
 | Page | What it does |
 |---|---|
-| **Skills** | The Roblox skill pack: read, add, update or remove ([details](#skills)). |
+| **Skills** | Search the Roblox skill pack; read, add, update or remove skills; approve or reject skills Claude proposed ([details](#skills)). |
 | **Knowledge Vault** | A live graph of every note and link, like Obsidian's graph view ([details](#knowledge-vault-graph)). |
 | **Sessions** | Your latest checkpoint (`_XVault/SESSIONS/Active.md`), **Continue in Claude**, and all earlier checkpoints to read. |
 
@@ -164,7 +187,8 @@ You're ready.
 | Page | What it does |
 |---|---|
 | **Account Handoff** | Save a checkpoint, switch to another Claude account you own, continue. |
-| **Settings** | Vault folder, Projects folder, animations (Full / Reduced). |
+| **Settings** | Vault folder, Projects folder, animations (Full / Reduced) and the colour **theme**. |
+| **Updates** | Check GitHub for a new XVault, download it (checked against its SHA-256), and choose automatic updates ([details](#updates--themes)). |
 | **Diagnostics** | App version, data and log locations, recent activity, for troubleshooting. |
 
 ---
@@ -210,10 +234,14 @@ Your graph settings are remembered.
 
 ## Skills
 
-Skills are expert guides that Claude Code loads only when a task needs them. XVault comes with **25**:
+Skills are expert guides that Claude Code loads only when a task needs them. XVault comes with **29**:
 
-- **XVault's own (3)**:
-  - **xvault-new-game** starts a game from `PROJECT_BRIEF.md`.
+- **XVault's own (7)**:
+  - **xvault-new-game**: the 7-stage design-first workflow ([details](#the-xvault-workflow)).
+  - **xvault-art-director**: writes and enforces each game's art direction.
+  - **xvault-blender-pipeline**: plan → model → UV → materials → rig → animate → export → check, with asset templates.
+  - **xvault-playtest**: the Studio test loop and the 7 checklists.
+  - **xvault-workflow-memory**: turns techniques that worked into skill proposals for you to approve.
   - **xvault-checkpoint** saves your progress to the vault.
   - **xvault-blender-to-roblox** covers export → import → check.
 - **gamedev-skills (8, Apache-2.0)**: Luau, the Studio workflow, DataStores, networking and anti-exploit, UI, physics, characters, simulator economy.
@@ -225,6 +253,8 @@ Every bundled file was read before it was included: no hidden commands, no reque
 - **Update** replaces a skill with XVault's version. The old copy is backed up first.
 - **Remove** moves the skill to a backup folder; nothing is deleted.
 - XVault **only touches skills it added**. Your own skills with the same name are left alone.
+- **Search** filters every list as you type ("ui", "datastore", "blender"…).
+- **Proposed by Claude**: skills Claude wrote in `_XVault/SKILL_PROPOSALS/` after something worked. Read them, then **Approve** (installs it) or **Reject** (moves it to `_rejected`; nothing is deleted). XVault refuses proposals that contain scripts or programs, files over 100 KB, or anything that looks like a password, cookie or key.
 
 Licences and sources: see [`third-party/`](third-party/).
 
@@ -287,6 +317,23 @@ Only your *work context* moves. Credits, plans and usage limits belong to each a
 - *"Model a low-poly crystal in Blender and bring it into Studio."*
 - *"Save a checkpoint."*
 - *"continue"*
+
+---
+
+## Updates & themes
+
+**Updates.** Open **Updates** and press **Check now**. XVault downloads a small file, [`latest.json`](latest.json), from this repository and compares versions. If there's a new one:
+
+1. Press **Download update**. XVault downloads the installer from this repository only and checks its SHA-256 fingerprint. If it doesn't match, the file is deleted and nothing is installed.
+2. Press **Restart and install**. XVault closes and the installer opens. Your settings, vault and projects are kept.
+
+Choose how automatic it is:
+
+- **Just tell me** (default): checks when XVault opens and shows **New** next to Updates in the sidebar.
+- **Download automatically**: also downloads it in the background and shows **Ready**. You still press **Restart and install** yourself, so nothing changes while you're working.
+- **Never check**: XVault never contacts GitHub unless you press Check now.
+
+**Themes.** **Settings → Theme**: Crimson (default), Ocean, Emerald, Violet, Sunset or Graphite. It changes straight away and is remembered on this PC.
 
 ---
 
@@ -364,7 +411,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.1.0** · Made by Xotiic Tech
+**XVault 0.2.0** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude and Claude Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 
