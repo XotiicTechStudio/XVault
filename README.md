@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 · Free · by Xotiic Tech**
 
-[**⬇ Download the installer**](downloads/XVault_0.2.0_x64-setup.exe) · [Portable .exe](downloads/XVault-0.2.0-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.3.0_x64-setup.exe) · [Portable .exe](downloads/XVault-0.3.0-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -27,14 +27,15 @@
 9. [Skills](#skills)
 10. [Connecting Roblox Studio](#connecting-roblox-studio)
 11. [Connecting Blender](#connecting-blender)
-12. [Checkpoints, continue & switching accounts](#checkpoints-continue--switching-accounts)
-13. [Things to say to Claude](#things-to-say-to-claude)
-14. [Updates & themes](#updates--themes)
-15. [Safety & privacy](#safety--privacy)
-16. [Troubleshooting](#troubleshooting)
-17. [FAQ](#faq)
-18. [Uninstall](#uninstall)
-19. [Support](#support)
+12. [Other AIs: ChatGPT, Gemini, local models](#other-ais-chatgpt-gemini-local-models)
+13. [Checkpoints, continue & switching accounts](#checkpoints-continue--switching-accounts)
+14. [Things to say to Claude](#things-to-say-to-claude)
+15. [Updates & themes](#updates--themes)
+16. [Safety & privacy](#safety--privacy)
+17. [Troubleshooting](#troubleshooting)
+18. [FAQ](#faq)
+19. [Uninstall](#uninstall)
+20. [Support](#support)
 
 ---
 
@@ -73,23 +74,23 @@ XVault doesn't need Node.js, Python or anything else. WebView2 is built into Win
 
 ### Option A — Installer (recommended)
 
-1. Download **[XVault_0.2.0_x64-setup.exe](downloads/XVault_0.2.0_x64-setup.exe)**.
+1. Download **[XVault_0.3.0_x64-setup.exe](downloads/XVault_0.3.0_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
 ### Option B — Portable
 
-Download **[XVault-0.2.0-portable.exe](downloads/XVault-0.2.0-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
+Download **[XVault-0.3.0-portable.exe](downloads/XVault-0.3.0-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
 
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.2.0_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.3.0_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.2.0_x64-setup.exe` | `EE47552DF4DDBC85ABBE4A0A963095FB4CD0D8C5B3C89119E24373A2242E5AC6` |
-| `XVault-0.2.0-portable.exe` | `20821ACF2D740DE73405A552A0AC4E5E3EDF547E764A3BF78A748353D137D2B0` |
+| `XVault_0.3.0_x64-setup.exe` | `7AE344CD057F1A2EA03675DA11CF665853DF488379E6ED85547611FCB185B6AE` |
+| `XVault-0.3.0-portable.exe` | `1E3E8DC097A26DD67DF058A133A32D944E84DE76C0D914A6AFC651774DAAA6C3` |
 
 ---
 
@@ -173,7 +174,8 @@ Just say *"make me a survival game"* and Claude starts at stage 1. Older games g
 | **Projects** | Every game in one card: its code folder and its vault notes together, with TODO progress and a plain-English **Next step**. **Find my games** looks for the Roblox games already on your PC. **Start Claude**, **Continue**, open the folder, or open the notes in Obsidian. Setup buttons add missing pieces (link a code folder elsewhere on your PC, add vault notes, add a `CLAUDE.md`, add the design kit). They never replace files that already exist. |
 | **Claude Code** | Version, account and plan; start Claude in the vault or any project; continue from the last checkpoint. |
 | **Roblox Studio** | Whether Studio is open and whether Claude can reach it, plus how to connect. |
-| **Blender** | Whether Blender is installed and connected, a **Set up with Claude** button, an asset checklist (Blender → Roblox), and ideas to ask Claude. |
+| **AI helpers** | Use Claude Code, **Codex (ChatGPT)**, **Gemini CLI** or **OpenCode** (almost any AI, including free local models through Ollama or LM Studio). Install, pick your main helper, and give it Roblox Studio + Blender ([details](#other-ais-chatgpt-gemini-local-models)). |
+| **Blender** | Whether Blender is installed and connected, a one-click **Connect Blender for me** button, an asset checklist (Blender → Roblox), and ideas to ask Claude. |
 | **Ropilot** | Optional paid helper. Shows what it overlaps with. XVault never starts it or spends its credits. |
 
 ### Knowledge
@@ -277,16 +279,37 @@ Keep Studio open with your place loaded while Claude works. Save your place firs
 
 ## Connecting Blender
 
-1. Install Blender 5.1 or newer.
-2. In XVault open **Blender** and press **Set up with Claude**.
-3. Claude Code opens. It:
-   - reads Blender's official MCP page (if it can't, it stops instead of guessing);
-   - checks your Blender version;
-   - walks you through adding the official **Blender Lab MCP** add-on and connecting it.
-   **It asks before every download, install or settings change**, and backs up config files first.
-4. Claude tests the connection with something harmless in a new empty Blender file.
+1. Install Blender 5.1 or newer (blender.org or the Microsoft Store).
+2. In XVault open **Blender** and press **Connect Blender for me**, then **Yes, connect it**.
+3. XVault does the rest:
+   - downloads Blender Lab's official MCP add-on and helper (version 1.0.3) from projects.blender.org and checks each file's SHA-256 fingerprint;
+   - adds the add-on to Blender and turns it on (if Blender is open, it asks you to close it first);
+   - installs the helper with **uv** (if you don't have uv, press **Install uv**: it's free, from astral.sh);
+   - backs up Claude Code's settings and adds `blender` to them;
+   - opens Blender and checks that Claude can reach it.
+4. If something goes wrong, the page says what to do next, or press **Ask Claude to help**.
 
 ⚠️ The connection lets Claude run Python inside Blender. Save your `.blend` files and keep backups. Use only one Blender connection at a time.
+
+---
+
+## Other AIs: ChatGPT, Gemini, local models
+
+Claude Code is XVault's main helper, but you can use others on the **AI helpers** page:
+
+| Helper | Made by | Signs in with |
+|---|---|---|
+| **Claude Code** | Anthropic | Your Claude account |
+| **Codex** | OpenAI | "Sign in with ChatGPT" |
+| **Gemini CLI** | Google | "Login with Google" (has a free tier) |
+| **OpenCode** | Open source | Any provider (OpenAI, Google, xAI, DeepSeek, OpenRouter...) or a **local model** from Ollama or LM Studio |
+
+- **Install** installs the official package with npm (needs [Node.js](https://nodejs.org)). XVault asks first.
+- **Use this one** makes it your main helper: XVault's Start and Continue buttons open it.
+- **Give it Roblox Studio + Blender** copies the connections Claude Code has into that AI's settings (backed up first).
+- Every AI follows the same rules: XVault adds `AGENTS.md` and `GEMINI.md` next to `CLAUDE.md` (never overwriting yours), and they all share the same vault checkpoint, so you can switch any time.
+- Each AI uses its own official login and your own plan. **XVault never stores API keys and never pays for anything.**
+- Local models are free and private but slower and weaker for big builds. Skills and Studio playtesting work best with Claude Code.
 
 ---
 
@@ -339,8 +362,8 @@ Choose how automatic it is:
 
 ## Safety & privacy
 
-- **No passwords, cookies, tokens or API keys** are ever stored by XVault. Sign-in always goes through Claude Code's own login.
-- **Everything stays on your PC.** XVault has no servers, no accounts and no tracking. It only contacts the internet when *you* press a link, and then only to official sites (Blender, Roblox, Obsidian, GitHub, Anthropic docs).
+- **No passwords, cookies, tokens or API keys** are ever stored by XVault. Sign-in always goes through each AI's own official login.
+- **Everything stays on your PC.** XVault has no servers, no accounts and no tracking. It only contacts the internet when *you* press a link, and then only to official sites (Blender, Roblox, Obsidian, GitHub, Anthropic, OpenAI, OpenCode, Ollama, LM Studio, Node.js).
 - **Claude asks first** before publishing, purchases, deleting files, big or irreversible changes, installs, settings changes or anything paid.
 - **Nothing is overwritten.** New Game, Projects and Skills only create files that are missing; replaced skills are backed up.
 - **XVault only works in your folders**: its own data folder, your vault, your Projects folder, and game folders you linked yourself.
@@ -411,7 +434,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.2.0** · Made by Xotiic Tech
+**XVault 0.3.0** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude and Claude Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 

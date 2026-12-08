@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "date": "2026-12-07",
-  "notes": "XVault 0.2.0\n\n- Design-first workflow: every new game gets a design/ kit (brief, game design, art direction, roadmap, playtest checklist and more). Claude plans the game with you in 7 stages and waits for your OK at each one.\n- New skills: art director, Blender asset pipeline, playtest loop, workflow memory. Add them on the Skills page.\n- Projects: Find my games looks for the Roblox games already on your PC, every card shows its next step, and Add design kit works on older games.\n- Skills: search, plus skills Claude proposes that you can read, approve or reject.\n- New Updates page: get new versions from GitHub, checked against their SHA-256 fingerprint.\n- Themes: Crimson, Ocean, Emerald, Violet, Sunset and Graphite (Settings > Theme).",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.2.0_x64-setup.exe",
-  "sha256": "EE47552DF4DDBC85ABBE4A0A963095FB4CD0D8C5B3C89119E24373A2242E5AC6"
+  "notes": "XVault 0.3.0\n\n- One-click Connect Blender: XVault installs Blender Lab's official add-on and helper (checked against their fingerprints), adds it to Claude Code and opens Blender for you.\n- New AI helpers page: use Codex (ChatGPT), Gemini CLI or OpenCode (almost any AI, including free local models with Ollama or LM Studio) as well as Claude Code. Pick your main helper and give it Roblox Studio + Blender in one click.\n- Every AI follows the same vault rules and checkpoint.",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.3.0_x64-setup.exe",
+  "sha256": "7AE344CD057F1A2EA03675DA11CF665853DF488379E6ED85547611FCB185B6AE"
 }
