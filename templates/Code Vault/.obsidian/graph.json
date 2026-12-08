@@ -1,0 +1,32 @@
+{
+  "colorGroups": [
+    {
+      "query": "path:PROJECTS",
+      "color": {
+        "a": 1,
+        "rgb": 14423100
+      }
+    },
+    {
+      "query": "path:\"CODING GUIDE\"",
+      "color": {
+        "a": 1,
+        "rgb": 5941759
+      }
+    },
+    {
+      "query": "path:WORKFLOWS",
+      "color": {
+        "a": 1,
+        "rgb": 4054148
+      }
+    },
+    {
+      "query": "path:_XVault",
+      "color": {
+        "a": 1,
+        "rgb": 16756768
+      }
+    }
+  ]
+}

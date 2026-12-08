@@ -8,7 +8,7 @@
 
 🎮 **Game Builder** for Roblox · 💻 **Code Builder** for everything else
 
-[**⬇ Download the installer**](downloads/XVault_0.5.0_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.5.1_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -22,24 +22,25 @@
 2. [Game Builder and Code Builder](#game-builder-and-code-builder)
 3. [What you need](#what-you-need)
 4. [Download & install](#download--install)
-5. [First-time setup (5 minutes)](#first-time-setup-5-minutes): the two folders, what's in a vault, terminal or desktop app, [already have a game?](#already-have-a-game)
-6. [Make your first game](#make-your-first-game)
-7. [The XVault workflow (how Claude makes a game with you)](#the-xvault-workflow)
-8. [Code Builder: apps, websites, bots and tools](#code-builder-apps-websites-bots-and-tools)
-9. [Every page explained](#every-page-explained)
-10. [Knowledge Vault graph](#knowledge-vault-graph)
-11. [Skills](#skills)
-12. [Connecting Roblox Studio](#connecting-roblox-studio)
-13. [Connecting Blender](#connecting-blender)
-14. [Other AIs: ChatGPT, Gemini, local models](#other-ais-chatgpt-gemini-local-models)
-15. [Checkpoints, continue & switching accounts](#checkpoints-continue--switching-accounts) (and [never losing progress](#ran-out-of-usage-without-saving-nothing-is-lost))
-16. [Things to say to Claude](#things-to-say-to-claude)
-17. [Updates & themes](#updates--themes)
-18. [Safety & privacy](#safety--privacy)
-19. [Troubleshooting](#troubleshooting)
-20. [FAQ](#faq)
-21. [Uninstall](#uninstall)
-22. [Support](#support)
+5. [Free vault templates (no app needed)](#free-vault-templates-no-app-needed)
+6. [First-time setup (5 minutes)](#first-time-setup-5-minutes): the two folders, what's in a vault, terminal or desktop app, [already have a game?](#already-have-a-game)
+7. [Make your first game](#make-your-first-game)
+8. [The XVault workflow (how Claude makes a game with you)](#the-xvault-workflow)
+9. [Code Builder: apps, websites, bots and tools](#code-builder-apps-websites-bots-and-tools)
+10. [Every page explained](#every-page-explained)
+11. [Knowledge Vault graph](#knowledge-vault-graph)
+12. [Skills](#skills)
+13. [Connecting Roblox Studio](#connecting-roblox-studio)
+14. [Connecting Blender](#connecting-blender)
+15. [Other AIs: ChatGPT, Gemini, local models](#other-ais-chatgpt-gemini-local-models)
+16. [Checkpoints, continue & switching accounts](#checkpoints-continue--switching-accounts) (and [never losing progress](#ran-out-of-usage-without-saving-nothing-is-lost))
+17. [Things to say to Claude](#things-to-say-to-claude)
+18. [Updates & themes](#updates--themes)
+19. [Safety & privacy](#safety--privacy)
+20. [Troubleshooting](#troubleshooting)
+21. [FAQ](#faq)
+22. [Uninstall](#uninstall)
+23. [Support](#support)
 
 ---
 
@@ -110,18 +111,37 @@ XVault itself doesn't need Node.js, Python or anything else. WebView2 is built i
 
 There is one file: the installer. Only the newest version is kept here; older versions can still be installed from **Updates → Version history** inside XVault.
 
-1. Download **[XVault_0.5.0_x64-setup.exe](downloads/XVault_0.5.0_x64-setup.exe)**.
+1. Download **[XVault_0.5.1_x64-setup.exe](downloads/XVault_0.5.1_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.5.0_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.5.1_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.5.0_x64-setup.exe` | `90141A92D0FDBF9496F9A0E3A194DAE5D4BC63571236079F910D60676721668C` |
+| `XVault_0.5.1_x64-setup.exe` | `2D7ACC91C0F9D8AE76AAD27423FDFDB596A740B3D7053BB86E97C1C146B80F50` |
+
+---
+
+## Free vault templates (no app needed)
+
+Both ready-made vaults are free to download and use, with or without the XVault app. Open the folder in [Obsidian](https://obsidian.md) and point Claude Code at it.
+
+| Template | What's inside | Download |
+|---|---|---|
+| **Game Vault** (Roblox) | `CLAUDE.md` rules for Claude, `HOME.md`, the Game Dev Guide, proven workflows, note templates (Decision Record, Bug Report, Daily Note, Mechanic Spec, Playtest Notes, Asset Request), `DAILY/`, the `_XVault` checkpoint, `/continue`, `/save-checkpoint` and `/save-workflow` commands, Obsidian graph colours | [Game Vault.zip](https://github.com/XotiicTechStudio/XVault/raw/main/templates/Game%20Vault.zip) |
+| **Code Vault** (apps, websites, bots, scripts) | `CLAUDE.md` rules, `HOME.md`, the Coding Guide (planning, structure, Git, testing, security, UI, desktop apps, websites, Discord bots, scripts, releases), workflows, note templates (Decision Record, Bug Report, Daily Note, Feature Spec, Release Notes, Project Overview), `DAILY/`, the checkpoint and commands, Obsidian graph colours | [Code Vault.zip](https://github.com/XotiicTechStudio/XVault/raw/main/templates/Code%20Vault.zip) |
+
+You can also browse them first: [templates/](templates/).
+
+**How to use one**
+1. Download the zip and unzip it where you want your vault (for example `D:Code Vault`).
+2. Open that folder in Obsidian (Open folder as vault). The graph colours, Templates and Daily notes are already set up.
+3. Start Claude Code in that folder and say **continue**. Claude reads `CLAUDE.md` and `HOME.md` and follows the vault's rules.
+4. Using the XVault app? Skip all this: press **Make my vault** and XVault does it for you.
 
 ---
 
@@ -679,7 +699,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.5.0** · Made by Xotiic Tech
+**XVault 0.5.1** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude, Claude Code, Discord, Tauri, Node.js, Python, Rust and VS Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 

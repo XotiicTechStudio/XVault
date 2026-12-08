@@ -1,15 +1,22 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "date": "2026-12-08",
-  "notes": "XVault 0.5.0: Game Builder + Code Builder\n\n- Two builders in one app. When XVault opens, pick Game Builder (Roblox, as before) or Code Builder (desktop apps, websites, Discord bots, scripts and tools). Tick \"remember\" to skip the choice; switch any time at the top of the sidebar.\n- Code Builder has its own vault and projects folder: a Coding Guide (planning, structure, Git, testing, security, desktop apps, websites, Discord bots, scripts, releases), recipes (Test Loop, Release a Desktop App, Save Tokens) its own checkpoint, and its own Knowledge Vault graph (with its own graph settings).\n- New Project: pick a type, describe it, and XVault makes the folder, plan documents (docs/) and Claude's rules for that kind of project, then hands it to Claude to plan with you first.\n- 7 new coding skills: new project, test loop, release, desktop apps (Tauri), websites, Discord bots, scripts.\n- Setup checks Node.js, Python, Rust and VS Code in Code Builder.\n- Remind Claude now picks the right vault: the coding vault in code projects, the Roblox vault otherwise. Underscores in the next step are kept.\n- Make my vault: no vault yet? Pick where and a name, and XVault makes a ready-made vault for that builder (guide, recipes, note templates, daily notes folder, checkpoint, Obsidian graph colours) and sets it up. Never fills a folder that already has files.\n- Each builder keeps its own linked project folders, so your Roblox games no longer show up in Code Builder.",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.5.0_x64-setup.exe",
-  "sha256": "90141A92D0FDBF9496F9A0E3A194DAE5D4BC63571236079F910D60676721668C",
+  "notes": "XVault 0.5.1\n\n- Make my vault is now on the Settings page too, so you can build a ready-made vault right where you pick your folders.\n- Free vault templates on GitHub: download the Game Vault or Code Vault zip and use it with or without the app.\n- Clearer folder hints in Settings.",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.5.1_x64-setup.exe",
+  "sha256": "2D7ACC91C0F9D8AE76AAD27423FDFDB596A740B3D7053BB86E97C1C146B80F50",
   "history": [
+    {
+      "version": "0.5.1",
+      "date": "2026-12-08",
+      "notes": "XVault 0.5.1\n\n- Make my vault is now on the Settings page too, so you can build a ready-made vault right where you pick your folders.\n- Free vault templates on GitHub: download the Game Vault or Code Vault zip and use it with or without the app.\n- Clearer folder hints in Settings.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.5.1_x64-setup.exe",
+      "sha256": "2D7ACC91C0F9D8AE76AAD27423FDFDB596A740B3D7053BB86E97C1C146B80F50"
+    },
     {
       "version": "0.5.0",
       "date": "2026-12-08",
       "notes": "XVault 0.5.0: Game Builder + Code Builder\n\n- Two builders in one app. When XVault opens, pick Game Builder (Roblox, as before) or Code Builder (desktop apps, websites, Discord bots, scripts and tools). Tick \"remember\" to skip the choice; switch any time at the top of the sidebar.\n- Code Builder has its own vault and projects folder: a Coding Guide (planning, structure, Git, testing, security, desktop apps, websites, Discord bots, scripts, releases), recipes (Test Loop, Release a Desktop App, Save Tokens) its own checkpoint, and its own Knowledge Vault graph (with its own graph settings).\n- New Project: pick a type, describe it, and XVault makes the folder, plan documents (docs/) and Claude's rules for that kind of project, then hands it to Claude to plan with you first.\n- 7 new coding skills: new project, test loop, release, desktop apps (Tauri), websites, Discord bots, scripts.\n- Setup checks Node.js, Python, Rust and VS Code in Code Builder.\n- Remind Claude now picks the right vault: the coding vault in code projects, the Roblox vault otherwise. Underscores in the next step are kept.\n- Make my vault: no vault yet? Pick where and a name, and XVault makes a ready-made vault for that builder (guide, recipes, note templates, daily notes folder, checkpoint, Obsidian graph colours) and sets it up. Never fills a folder that already has files.\n- Each builder keeps its own linked project folders, so your Roblox games no longer show up in Code Builder.",
-      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.5.0_x64-setup.exe",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/b12aa5771d1aa4ad307780e6298862c6aa9618a7/downloads/XVault_0.5.0_x64-setup.exe",
       "sha256": "90141A92D0FDBF9496F9A0E3A194DAE5D4BC63571236079F910D60676721668C"
     },
     {
