@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 · Free · by Xotiic Tech**
 
-[**⬇ Download the installer**](downloads/XVault_0.4.1_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.4.2_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -74,18 +74,18 @@ XVault doesn't need Node.js, Python or anything else. WebView2 is built into Win
 
 There is one file: the installer. Only the newest version is kept here; older versions can still be installed from **Updates → Version history** inside XVault.
 
-1. Download **[XVault_0.4.1_x64-setup.exe](downloads/XVault_0.4.1_x64-setup.exe)**.
+1. Download **[XVault_0.4.2_x64-setup.exe](downloads/XVault_0.4.2_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.4.1_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.4.2_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.4.1_x64-setup.exe` | `03243DA3FD714F29C9837AF37F8E95BF201E471087595DD0C52DCCB3ED621027` |
+| `XVault_0.4.2_x64-setup.exe` | `649557C81E513495386FA26EDFCEB9E37993EEFDD7272929EC4E8B958FD6B262` |
 
 ---
 
@@ -409,6 +409,14 @@ Claude keeps a **checkpoint** in your vault at `_XVault/SESSIONS/Active.md`. It 
 
 Only your *work context* moves. Credits, plans and usage limits belong to each account and are never shared, combined or bypassed. XVault never switches accounts by itself.
 
+### Ran out of usage without saving? Nothing is lost
+- **Remind Claude where you left off** (Setup page): turn it on once. Every time Claude starts, resumes or compacts, an official Claude Code hook tells it your vault, the **next step from your checkpoint**, to **save after every step**, and to keep token use low (about 200 tokens per session). Your other Claude settings are kept and backed up first; turn it off any time.
+- Claude's rules (`CLAUDE.md`) now say **save as you go**: after every finished step it updates the checkpoint and the game's Progress / Build Log. A sudden stop loses at most one step.
+- Close XVault, come back tomorrow, press **Continue where I left off** on Home: Claude opens in your vault and carries on.
+
+### Save tokens
+Your vault has a recipe, **Save Tokens and Never Lose Progress**, and the Guide page has the short version. Based on the [official Claude Code docs](https://code.claude.com/docs/en/costs): one task per session, `/compact` at break points, name the files Claude should read, text checks over screenshots, turn off tools you aren't using (`/mcp`), Sonnet for small jobs, and `/context` / `/usage` to see where tokens go.
+
 ---
 
 ## Things to say to Claude
@@ -530,7 +538,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.4.1** · Made by Xotiic Tech
+**XVault 0.4.2** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude and Claude Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 

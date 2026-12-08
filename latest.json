@@ -1,15 +1,22 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "date": "2026-12-08",
-  "notes": "XVault 0.4.1\n\n- New games don't start from scratch: every game now gets a starter kit (its own CLAUDE.md rules, and starting modules for theme, UI kit with hover/press feel, effects and camera shake, safe server remotes with type checks and rate limits, and a lighting preset script) plus a vault Playbook, Build Log and References note.\n- Quality pack: five new skills that push Claude toward a polished, high-end look: lighting and post-processing presets, PBR materials and textures, a VFX kit, a UI polish kit, and a screenshot polish pass that scores the game and fixes the weakest parts first.\n- New vault recipe: Polish Pass (the screenshot review loop).\n- Updates: version history is built into the app, so every past version shows even before GitHub answers, and the check always gets the newest list from GitHub.\n- Updates: if GitHub hasn't caught up with the version you installed, XVault says so instead of calling the older one \"Newest\".\n- One installer download instead of many.",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.1_x64-setup.exe",
-  "sha256": "03243DA3FD714F29C9837AF37F8E95BF201E471087595DD0C52DCCB3ED621027",
+  "notes": "XVault 0.4.2\n\n- Never lose progress: a new Setup switch, \"Remind Claude where you left off\", tells every new, resumed or compacted Claude session your vault, your next step and to save after every step. If usage runs out or XVault is closed, nothing is lost.\n- One-click Continue: Home's \"Continue where I left off\" opens Claude in your vault and carries on from your checkpoint.\n- Save tokens: a new vault recipe and Guide card with the official tips (one task per session, compact at break points, text checks over screenshots, turn off unused tools, Sonnet for small jobs, /context and /usage).\n- CLAUDE.md now has \"save as you go\" and compaction rules, in the vault and in every new game.",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.2_x64-setup.exe",
+  "sha256": "649557C81E513495386FA26EDFCEB9E37993EEFDD7272929EC4E8B958FD6B262",
   "history": [
+    {
+      "version": "0.4.2",
+      "date": "2026-12-08",
+      "notes": "XVault 0.4.2\n\n- Never lose progress: a new Setup switch, \"Remind Claude where you left off\", tells every new, resumed or compacted Claude session your vault, your next step and to save after every step. If usage runs out or XVault is closed, nothing is lost.\n- One-click Continue: Home's \"Continue where I left off\" opens Claude in your vault and carries on from your checkpoint.\n- Save tokens: a new vault recipe and Guide card with the official tips (one task per session, compact at break points, text checks over screenshots, turn off unused tools, Sonnet for small jobs, /context and /usage).\n- CLAUDE.md now has \"save as you go\" and compaction rules, in the vault and in every new game.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.2_x64-setup.exe",
+      "sha256": "649557C81E513495386FA26EDFCEB9E37993EEFDD7272929EC4E8B958FD6B262"
+    },
     {
       "version": "0.4.1",
       "date": "2026-12-08",
       "notes": "XVault 0.4.1\n\n- New games don't start from scratch: every game now gets a starter kit (its own CLAUDE.md rules, and starting modules for theme, UI kit with hover/press feel, effects and camera shake, safe server remotes with type checks and rate limits, and a lighting preset script) plus a vault Playbook, Build Log and References note.\n- Quality pack: five new skills that push Claude toward a polished, high-end look: lighting and post-processing presets, PBR materials and textures, a VFX kit, a UI polish kit, and a screenshot polish pass that scores the game and fixes the weakest parts first.\n- New vault recipe: Polish Pass (the screenshot review loop).\n- Updates: version history is built into the app, so every past version shows even before GitHub answers, and the check always gets the newest list from GitHub.\n- Updates: if GitHub hasn't caught up with the version you installed, XVault says so instead of calling the older one \"Newest\".\n- One installer download instead of many.",
-      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.1_x64-setup.exe",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/cdb61c138706efd5def96ff7472e9ffaf9e2e196/downloads/XVault_0.4.1_x64-setup.exe",
       "sha256": "03243DA3FD714F29C9837AF37F8E95BF201E471087595DD0C52DCCB3ED621027"
     },
     {
