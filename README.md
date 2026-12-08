@@ -6,7 +6,7 @@
 
 **Windows 10 / 11 · Free · by Xotiic Tech**
 
-[**⬇ Download the installer**](downloads/XVault_0.3.2_x64-setup.exe) · [Portable .exe](downloads/XVault-0.3.2-portable.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
+[**⬇ Download the installer**](downloads/XVault_0.4.0_x64-setup.exe) · [**💬 Support Discord**](https://discord.gg/SVvZFnct37)
 
 ![XVault — Knowledge Vault graph](docs/knowledge-vault.jpg)
 
@@ -19,7 +19,7 @@
 1. [What is XVault?](#what-is-xvault)
 2. [What you need](#what-you-need)
 3. [Download & install](#download--install)
-4. [First-time setup (5 minutes)](#first-time-setup-5-minutes)
+4. [First-time setup (5 minutes)](#first-time-setup-5-minutes): the two folders, what's in a vault, terminal or desktop app, [already have a game?](#already-have-a-game)
 5. [Make your first game](#make-your-first-game)
 6. [The XVault workflow (how Claude makes a game with you)](#the-xvault-workflow)
 7. [Every page explained](#every-page-explained)
@@ -59,7 +59,7 @@ XVault ties these together. It checks that everything is set up, starts Claude i
 | | Needed? | Where to get it |
 |---|---|---|
 | **Windows 10 or 11** (64-bit) | ✅ Required | — |
-| **Claude Code** + a Claude account (Pro / Max) | ✅ Required | [Official guide](https://docs.anthropic.com/en/docs/claude-code) |
+| **Claude Code** + a Claude account (Pro / Max) | ✅ Required (or another AI, see [Other AIs](#other-ais-chatgpt-gemini-local-models)) | [Official guide](https://docs.anthropic.com/en/docs/claude-code), or use it inside the [Claude desktop app](https://claude.ai/download) |
 | **Roblox Studio** | ✅ Required | [create.roblox.com](https://create.roblox.com/) |
 | **Git** | Recommended | [git-scm.com](https://git-scm.com/) |
 | **Obsidian** | Optional (to edit notes) | [obsidian.md](https://obsidian.md/) |
@@ -72,40 +72,99 @@ XVault doesn't need Node.js, Python or anything else. WebView2 is built into Win
 
 ## Download & install
 
-### Option A — Installer (recommended)
+There is one file: the installer. Only the newest version is kept here; older versions can still be installed from **Updates → Version history** inside XVault.
 
-1. Download **[XVault_0.3.2_x64-setup.exe](downloads/XVault_0.3.2_x64-setup.exe)**.
+1. Download **[XVault_0.4.0_x64-setup.exe](downloads/XVault_0.4.0_x64-setup.exe)**.
 2. Double-click it.
 3. Windows may show **"Windows protected your PC"** because XVault isn't code-signed yet. Click **More info → Run anyway**.
 4. It installs for your user only (no admin prompt) and adds a Start menu and desktop shortcut with the crimson ✖ icon.
 
-### Option B — Portable
-
-Download **[XVault-0.3.2-portable.exe](downloads/XVault-0.3.2-portable.exe)**, put it anywhere and run it. Nothing gets installed. Your settings are saved in the same place as the installed version.
-
 ### Check your download (optional)
 
-In PowerShell: `Get-FileHash .\XVault_0.3.2_x64-setup.exe`
+In PowerShell: `Get-FileHash .\XVault_0.4.0_x64-setup.exe`
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.3.2_x64-setup.exe` | `3BD318E60C06AE0F62C346735F4086BCB41DFDAD27305F35A3E8E859754C352E` |
-| `XVault-0.3.2-portable.exe` | `D17A68948B9561AD135BAE0824EB257E8DD71A5039B4010F6AA92E19FAE4904E` |
+| `XVault_0.4.0_x64-setup.exe` | `48AC2DBD059B995852D73A74E7053043D97A1FB3364AA71920B9F8EEAC092054` |
 
 ---
 
 ## First-time setup (5 minutes)
 
-1. **Open XVault.** After a short crimson ✖ intro you land on **Home**.
-2. **Settings → Vault folder.** Choose the folder that holds your notes. If you use Obsidian, pick the vault folder itself. Picking the hidden `.obsidian` folder inside it by mistake is fine: XVault uses the vault around it.
-   No vault yet? Make an empty folder (for example `Documents\RobloxVault`). XVault and Claude fill it in as you go.
-3. **Settings → Projects folder.** Choose where your game folders live (for example `D:\Games`). New games are created here.
-4. **Setup page.** Press **Check again**. Every row should be green, or say *Optional*. Each row explains how to fix it if not.
-5. **Claude Code page.** If it says *Not signed in*, press **Sign in**. Claude's own sign-in window opens; XVault never sees your password.
-6. **Skills page.** Read any skill you like, then press **Add all**. Claude now has expert Roblox know-how in every project.
-7. **Roblox Studio.** Open Studio with a place and turn on its MCP server ([how](#connecting-roblox-studio)). The Roblox Studio page turns green when Claude can reach it.
+### The two folders XVault needs
 
-You're ready.
+XVault works with **two separate folders**. Getting these right is most of the setup.
+
+| | Vault folder | Projects folder |
+|---|---|---|
+| **What it is** | Your **notes and knowledge**: plans, to-dos, progress, the game-dev guide and Claude's rules. | Your games' **code and files**, one folder per game. |
+| **Example** | `Documents\XVault` or `D:\XVault` | `D:\Roblox Games` |
+| **What's inside** | See the table below. | `D:\Roblox Games\MyObby\` with `PROJECT_BRIEF.md`, `design/`, `references/` and (Rojo games) `default.project.json` + `src/` |
+| **Opened with** | XVault, and optionally Obsidian | Roblox Studio, Rojo / VS Code, Claude |
+| **Brand new?** | Make an **empty folder**; XVault fills it in for you | Make an **empty folder**; New Game creates game folders in it |
+
+> **Keep them apart.** Notes go in the vault, code goes in the Projects folder. Don't put the vault inside a game folder or a game folder inside the vault.
+
+**What XVault looks for in your vault** (all created for you by *Set up this folder as my vault*):
+
+| File / folder | What it's for |
+|---|---|
+| `CLAUDE.md` | The rules Claude follows in this vault (safe Roblox code, ask before big changes, read notes first). |
+| `HOME.md` | The start page: your games, the guide and your recipes. |
+| `GAME DEV GUIDE/` | 17 short notes on making better Roblox games (design, art, lighting, UI, game feel, performance, security, saving, money, growth). |
+| `WORKFLOWS/` | Recipes that worked, so Claude repeats them the same way. Say "save this workflow" to add one. |
+| `PROJECTS/<Game>/` | Each game's notes: Overview, Brief, TODO, Progress, Build Log, References. Made by New Game or Projects → *Add notes*. |
+| `_XVault/SESSIONS/Active.md` | **The checkpoint**: where you left off. Claude updates it when you say *save checkpoint* and reads it when you say *continue*. |
+| `.claude/commands/` | Shortcuts Claude understands: `/continue`, `/save-checkpoint`, `/save-workflow`. |
+| `.obsidian/` | Only if you open the folder in Obsidian (optional). |
+
+### Step by step
+
+1. **Open XVault.** After a short crimson ✖ intro you land on **Home**.
+2. **Settings → Vault folder.** Press **Browse…** and pick your notes folder.
+   - Already use Obsidian? Pick that vault (the folder that *contains* `.obsidian`; picking `.obsidian` itself by mistake is fine too).
+   - Starting fresh? Make an empty folder such as `Documents\XVault` and pick it.
+3. **Settings → Projects folder.** Pick (or make) the folder for your games' code, e.g. `D:\Roblox Games`. Press **Save**.
+4. **Home → Knowledge vault card.** If it says *No CLAUDE.md*, press **Set up this folder as my vault**. XVault adds the files above. It only creates missing files and never changes anything already there.
+5. **Setup page.** Press **Check my PC**. Every row should be green or say *optional*; each red row says how to fix it. (Git found but not on PATH? The row tells you the one command to fix it.)
+6. **Claude sign-in.** If Setup says *Not signed in*, press **Sign in**. Claude's own login opens; XVault never sees your password.
+7. **Skills page.** Press **Add all**. Claude now has expert Roblox know-how in every project.
+8. **Roblox Studio.** Open Studio with a place and turn on its MCP server ([how](#connecting-roblox-studio)).
+9. **Blender (optional).** Blender page → **Connect Blender for me** ([details](#connecting-blender)).
+10. **Setup → Get Claude ready** (do this once per Claude account). Claude opens in your vault with a starter message. It:
+    - reads your vault's `CLAUDE.md`, `HOME.md` and checkpoint;
+    - checks its tools (Roblox Studio, Blender, skills) and tells you what's missing and which XVault page fixes it;
+    - **asks you**, then saves a short **XVault memory** in `~/.claude/CLAUDE.md` (your folders and rules), so it remembers them in every project;
+    - asks whether you want to **start a new game** or **keep working on one you have**.
+
+You're ready. Next: [already have a game](#already-have-a-game) or [start from scratch](#make-your-first-game).
+
+### Claude in a terminal, or the Claude desktop app?
+
+Both are the **same Claude Code**, with the same skills, Roblox Studio and Blender connections. Pick on **AI helpers**:
+
+| | Claude Code (terminal) — default | Claude desktop app |
+|---|---|---|
+| What opens | Its own window, already in the right folder, with your first message typed in | The Claude app; your first message is **copied** |
+| What you do | Just answer Claude | In the **Code** tab, choose the folder XVault names, press **Ctrl+V** and **Enter** |
+| Good for | The fewest clicks | If you prefer the app's window, chat history and file view |
+
+### Already have a game?
+
+1. Finish the setup above (both folders, vault set up, Get Claude ready).
+2. **Projects → Find my games.** XVault looks in your Projects folder, Documents, Desktop, Downloads, OneDrive and your drives for:
+   - **Rojo projects** (a `default.project.json` file),
+   - **XVault games** (`PROJECT_BRIEF.md` or `design/GAME_BRIEF.md`),
+   - **saved places** (`.rbxl` / `.rbxlx` files).
+   It only reads folder and file names and changes nothing. Press **Add** next to yours.
+   Not found? It may be a place saved only on Roblox: in Studio use **File → Save to File As…** into a folder inside your Projects folder, then search again. Or press **Link code folder** on the game's card and pick its folder.
+3. On the game's card, follow the **Next step** tip. Usually:
+   - **Add notes**: creates `PROJECTS/<Game>/` in your vault (Overview, TODO, Progress).
+   - **Add design kit**: adds a `design/` folder of planning docs (only missing files).
+   - **Add CLAUDE.md**: rules for Claude inside the game folder.
+4. Open the game in **Roblox Studio** and turn on the MCP server.
+5. Press **Start Claude** on the card. Tell it what you want: *"Read my notes and tell me where this game stands"*, *"Make the models look better"*, *"Fix the bugs"*.
+6. Before you stop: say **save checkpoint**. Next time press **Continue**.
 
 ---
 
@@ -163,9 +222,9 @@ Just say *"make me a survival game"* and Claude starts at stage 1. Older games g
 ### Overview
 | Page | What it does |
 |---|---|
-| **Home** | Status of Claude, Studio, Blender and Ropilot at a glance; your vault; recent activity. Big buttons: *Start a new game*, *Open a game*, *Continue*. |
-| **Setup** | Checks this PC for Git, Claude Code (and sign-in), Roblox Studio, the Studio connection, Blender, Obsidian and Ropilot. It explains anything missing in plain English and never installs anything by itself. |
-| **How to use** | This guide in short, inside the app. |
+| **Home** | Status of Claude, Studio, Blender and Ropilot at a glance; your vault (with **Set up this folder as my vault** if it's new); recent activity; **Next up** from your checkpoint. Big buttons: *Start a new game*, *Open a game*, *Continue*. |
+| **Setup** | Checks this PC for Git, Claude Code (and sign-in), Roblox Studio, the Studio connection, Blender, Obsidian and Ropilot, and explains anything missing in plain English. **Get Claude ready** opens Claude with a starter message so it learns your vault, checks its tools, saves an XVault memory (after asking) and asks what you want to make. |
+| **How to use** | Inside-the-app guide: *I already have a game* and *Start from scratch* step lists, your two folders explained, terminal vs desktop app, and the XVault workflow. |
 
 ### Build
 | Page | What it does |
@@ -174,7 +233,7 @@ Just say *"make me a survival game"* and Claude starts at stage 1. Older games g
 | **Projects** | Every game in one card: its code folder and its vault notes together, with TODO progress and a plain-English **Next step**. **Find my games** looks for the Roblox games already on your PC. **Start Claude**, **Continue**, open the folder, or open the notes in Obsidian. Setup buttons add missing pieces (link a code folder elsewhere on your PC, add vault notes, add a `CLAUDE.md`, add the design kit). They never replace files that already exist. |
 | **Claude Code** | Version, account and plan; start Claude in the vault or any project; continue from the last checkpoint. |
 | **Roblox Studio** | Whether Studio is open and whether Claude can reach it, plus how to connect. |
-| **AI helpers** | Use Claude Code, **Codex (ChatGPT)**, **Gemini CLI** or **OpenCode** (almost any AI, including free local models through Ollama or LM Studio). Install, pick your main helper, and give it Roblox Studio + Blender ([details](#other-ais-chatgpt-gemini-local-models)). |
+| **AI helpers** | Use Claude Code in a terminal or the **Claude desktop app**, **Codex (ChatGPT)**, **Gemini CLI** or **OpenCode** (almost any AI, including free local models through Ollama or LM Studio). Install, pick your main helper, and give it Roblox Studio + Blender ([details](#other-ais-chatgpt-gemini-local-models)). |
 | **Blender** | Whether Blender is installed and connected, a one-click **Connect Blender for me** button, an asset checklist (Blender → Roblox), and ideas to ask Claude. |
 | **Ropilot** | Optional paid helper. Shows what it overlaps with. XVault never starts it or spends its credits. |
 
@@ -190,7 +249,7 @@ Just say *"make me a survival game"* and Claude starts at stage 1. Older games g
 |---|---|
 | **Account Handoff** | Save a checkpoint, switch to another Claude account you own, continue. |
 | **Settings** | Vault folder, Projects folder, animations (Full / Reduced) and the colour **theme**. |
-| **Updates** | Check GitHub for a new XVault, download it (checked against its SHA-256), and choose automatic updates ([details](#updates--themes)). |
+| **Updates** | Check GitHub for a new XVault, download it (checked against its SHA-256), choose automatic updates, and browse the **version history**: read what each version added or go back to an older one ([details](#updates--themes)). |
 | **Diagnostics** | App version, data and log locations, recent activity, for troubleshooting. |
 
 ---
@@ -299,7 +358,8 @@ Claude Code is XVault's main helper, but you can use others on the **AI helpers*
 
 | Helper | Made by | Signs in with |
 |---|---|---|
-| **Claude Code** | Anthropic | Your Claude account |
+| **Claude Code (terminal)** | Anthropic | Your Claude account |
+| **Claude desktop app** | Anthropic | Your Claude account (use the **Code** tab) |
 | **Codex** | OpenAI | "Sign in with ChatGPT" |
 | **Gemini CLI** | Google | "Login with Google" (has a free tier) |
 | **OpenCode** | Open source | Any provider (OpenAI, Google, xAI, DeepSeek, OpenRouter...) or a **local model** from Ollama or LM Studio |
@@ -350,11 +410,17 @@ Only your *work context* moves. Credits, plans and usage limits belong to each a
 1. Press **Download update**. XVault downloads the installer from this repository only and checks its SHA-256 fingerprint. If it doesn't match, the file is deleted and nothing is installed.
 2. Press **Restart and install**. XVault closes and the installer opens. Your settings, vault and projects are kept.
 
+**Version history.** The Updates page lists every XVault version, newest first.
+- Press a version to read **what was added** in it.
+- Press **Go back to this version** to install an older one (or **Install this version** to reinstall). It's downloaded and checked the same way as an update, and your settings, vault and projects are kept. Windows may ask to remove the newer version first; say yes.
+
 Choose how automatic it is:
 
 - **Just tell me** (default): checks when XVault opens and shows **New** next to Updates in the sidebar.
 - **Download automatically**: also downloads it in the background and shows **Ready**. You still press **Restart and install** yourself, so nothing changes while you're working.
 - **Never check**: XVault never contacts GitHub unless you press Check now.
+
+> **Keeping your data.** Updates never delete your data. Only **uninstalling** with *Delete app data* ticked removes XVault's own settings (`%APPDATA%\com.xvault.desktop\`). Your vault, game folders, skills and Claude/Blender/Studio connections are never touched. If it happens, just choose your two folders again in Settings and re-add your games on Projects.
 
 **Themes.** **Settings → Theme**: Crimson (default), Ocean, Emerald, Violet, Sunset or Graphite. It changes straight away and is remembered on this PC.
 
@@ -384,6 +450,9 @@ Your settings are stored in `%APPDATA%\com.xvault.desktop\`, together with the l
 | Problem | Fix |
 |---|---|
 | **"Windows protected your PC"** | XVault isn't code-signed yet. Click **More info → Run anyway**. Check the SHA-256 above if you want to be sure. |
+| **"No CLAUDE.md" on Home** | The vault folder isn't set up yet. Press **Set up this folder as my vault** on Home. |
+| **My settings are empty after reinstalling** | You uninstalled with *Delete app data* ticked. Pick your two folders again in Settings, then Projects → **Find my games**. Your vault and games are untouched. |
+| **Find my games doesn't list my game** | It needs a `default.project.json`, `PROJECT_BRIEF.md` or a saved `.rbxl`. Save the place to a file in Studio, or use **Link code folder**. |
 | **Claude Code: Not installed** | Install it from the [official guide](https://docs.anthropic.com/en/docs/claude-code), then press **Check again**. |
 | **Claude Code: Not signed in** | Claude Code page → **Sign in**. |
 | **Roblox Studio: Not connected** | Studio must be open **with a place**, the MCP server switch must be on, and Claude Code must have it added. See [Connecting Roblox Studio](#connecting-roblox-studio). |
@@ -417,7 +486,7 @@ Your settings are stored in `%APPDATA%\com.xvault.desktop\`, together with the l
 
 ## Uninstall
 
-**Settings → Apps → Installed apps → XVault → Uninstall** (or delete the portable `.exe`).
+**Settings → Apps → Installed apps → XVault → Uninstall**.
 
 Your vault, games and skills are **not** removed. To remove everything, also delete `%APPDATA%\com.xvault.desktop\` and, if you want, the skills XVault added in `%USERPROFILE%\.claude\skills\` (each has a `.xvault-skill` file).
 
@@ -434,7 +503,7 @@ When reporting a bug, include:
 
 <div align="center">
 
-**XVault 0.3.2** · Made by Xotiic Tech
+**XVault 0.4.0** · Made by Xotiic Tech
 
 *Roblox, Blender, Obsidian, Claude and Claude Code are trademarks of their owners. XVault is an independent tool and is not affiliated with or endorsed by any of them. See [third-party notices](third-party/THIRD_PARTY_NOTICES.md).*
 

@@ -1,7 +1,44 @@
 {
-  "version": "0.3.2",
+  "version": "0.4.0",
   "date": "2026-12-08",
-  "notes": "XVault 0.3.2\n\n- Setup now finds Git even when it is not on your PATH, and tells you how to fix PATH.\n- Home: the \"Next up\" reminder from your checkpoint is now one short sentence without stray Markdown marks.\n\nAlso in 0.3.0: one-click Connect Blender, and the AI helpers page (ChatGPT, Gemini, OpenCode and local models).",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.3.2_x64-setup.exe",
-  "sha256": "3BD318E60C06AE0F62C346735F4086BCB41DFDAD27305F35A3E8E859754C352E"
+  "notes": "XVault 0.4.0\n\n- Version history on the Updates page: read what every version added, or go back to an older one (checked the same way as updates).\n- Claude desktop app: pick it on AI helpers and XVault opens the app and copies your first message, instead of a terminal.\n- Get Claude ready (Setup): Claude reads your vault, checks its tools, saves an XVault memory (after asking) and asks what you want to make.\n- Set up this folder as my vault (Home): turns any empty folder into a full XVault vault with the Game Dev Guide, recipes, rules and checkpoint. Never overwrites.\n- How to use: clear step lists for \"I already have a game\" and \"Start from scratch\", plus your two folders explained.\n- Much more detailed README.",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.0_x64-setup.exe",
+  "sha256": "48AC2DBD059B995852D73A74E7053043D97A1FB3364AA71920B9F8EEAC092054",
+  "history": [
+    {
+      "version": "0.4.0",
+      "date": "2026-12-08",
+      "notes": "XVault 0.4.0\n\n- Version history on the Updates page: read what every version added, or go back to an older one (checked the same way as updates).\n- Claude desktop app: pick it on AI helpers and XVault opens the app and copies your first message, instead of a terminal.\n- Get Claude ready (Setup): Claude reads your vault, checks its tools, saves an XVault memory (after asking) and asks what you want to make.\n- Set up this folder as my vault (Home): turns any empty folder into a full XVault vault with the Game Dev Guide, recipes, rules and checkpoint. Never overwrites.\n- How to use: clear step lists for \"I already have a game\" and \"Start from scratch\", plus your two folders explained.\n- Much more detailed README.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.4.0_x64-setup.exe",
+      "sha256": "48AC2DBD059B995852D73A74E7053043D97A1FB3364AA71920B9F8EEAC092054"
+    },
+    {
+      "version": "0.3.2",
+      "date": "2026-12-08",
+      "notes": "XVault 0.3.2\n\n- Setup finds Git even when it isn't on your PATH, and tells you how to fix PATH.\n- Home: the \"Next up\" reminder from your checkpoint is one short sentence without stray Markdown marks.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/46e4af863ad86480ca14bfee3c9cb3282feef3b8/downloads/XVault_0.3.2_x64-setup.exe",
+      "sha256": "3BD318E60C06AE0F62C346735F4086BCB41DFDAD27305F35A3E8E859754C352E"
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-12-07",
+      "notes": "XVault 0.3.0\n\n- One-click Connect Blender: installs Blender Lab's official add-on and helper (fingerprint-checked), adds it to Claude Code and opens Blender.\n- AI helpers page: Codex (ChatGPT), Gemini CLI and OpenCode (almost any AI, including free local models with Ollama or LM Studio) as well as Claude Code.\n- Every AI follows the same vault rules and checkpoint.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/62b80c8200bb99e2b823f51d78aa4978f1e92edd/downloads/XVault_0.3.0_x64-setup.exe",
+      "sha256": "7AE344CD057F1A2EA03675DA11CF665853DF488379E6ED85547611FCB185B6AE"
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-07",
+      "notes": "XVault 0.2.0\n\n- Design-first workflow: every new game gets a design/ kit and Claude plans it with you in 7 stages.\n- New skills: art director, Blender asset pipeline, playtest loop, workflow memory.\n- Projects: Find my games, a Next step on every card, Add design kit.\n- Skills: search, plus skills Claude proposes that you approve or reject.\n- Updates page (from GitHub, fingerprint-checked) and colour themes.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/4efcded4a4b91cd4b9269c36730e06923cdc27de/downloads/XVault_0.2.0_x64-setup.exe",
+      "sha256": "EE47552DF4DDBC85ABBE4A0A963095FB4CD0D8C5B3C89119E24373A2242E5AC6"
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-06",
+      "notes": "XVault 0.1.0\n\n- First release: Setup checks, New Game with 12 templates, Projects, the Roblox skill pack, the Knowledge Vault graph, checkpoints and Account Handoff.\n- Has no Updates page: install 0.2.0 or newer to get updates inside the app.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/afbad53f898dec5a3be4ab8bd03b77e46f7fb129/downloads/XVault_0.1.0_x64-setup.exe",
+      "sha256": "11EB9E3D40C4CA704B52CAE3DD5EB4D9035FB8A56FF349943C26E83649FC3F1D"
+    }
+  ]
 }
