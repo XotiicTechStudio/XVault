@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✖ XVault
+# XVault
 
 ### Make Roblox games with Claude — Studio, Blender and your notes, all in one place.
 
