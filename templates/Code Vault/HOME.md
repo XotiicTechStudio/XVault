@@ -15,6 +15,7 @@ Progress, Build Log). Link them here as you go.
 
 ## Recipes that worked
 - [[TEMPLATES/README|Note templates]]: feature spec, bug report, decision record, release notes, project overview, daily note.
+- [[Inbox]]: quick ideas. Each project starts at its own "00 Start Here" note.
 - [[Workflow Library]]: say **"save this workflow"** when Claude gets something right.
 
 ## How to work with Claude

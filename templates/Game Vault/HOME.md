@@ -14,6 +14,7 @@ Progress, Build Log, References). Link them here as you go.
 
 ## Recipes that worked
 - [[TEMPLATES/README|Note templates]]: mechanic spec, playtest notes, bug report, decision record, asset request, daily note.
+- [[Inbox]]: quick ideas. Each project starts at its own "00 Start Here" note.
 - [[Workflow Library]]: say **"save this workflow"** when Claude gets something right.
 
 ## How to work with Claude

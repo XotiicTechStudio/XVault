@@ -108,7 +108,7 @@ Already have XVault? Open **Updates → Install update**. Your settings, vaults 
 
 | File | SHA-256 |
 |---|---|
-| `XVault_0.6.0_x64-setup.exe` | `SHA256_PLACEHOLDER` |
+| `XVault_0.6.0_x64-setup.exe` | `20E5E3872F68D40BEA05A018580A2E4C50A6306391A00F5582794F856E589D46` |
 
 ---
 
@@ -244,7 +244,6 @@ The **Community** page connects XVault users:
 
 Joining needs only a username (no email). Be kind, and never post passwords, keys or personal info. Every message, suggestion and vault can be reported, and moderators can remove posts and ban.
 
-Running your own copy? The server is free to host on **Supabase** and **Render**. Follow [community/COMMUNITY_SETUP.txt](community/COMMUNITY_SETUP.txt) (database SQL included).
 
 ---
 

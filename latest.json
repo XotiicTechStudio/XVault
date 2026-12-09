@@ -1,15 +1,22 @@
 {
-  "version": "0.5.1",
+  "version": "0.6.0",
   "date": "2026-12-08",
-  "notes": "XVault 0.5.1\n\n- Make my vault is now on the Settings page too, so you can build a ready-made vault right where you pick your folders.\n- Free vault templates on GitHub: download the Game Vault or Code Vault zip and use it with or without the app.\n- Clearer folder hints in Settings.",
-  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.5.1_x64-setup.exe",
-  "sha256": "2D7ACC91C0F9D8AE76AAD27423FDFDB596A740B3D7053BB86E97C1C146B80F50",
+  "notes": "XVault 0.6.0: Notes, Prompts, Plugins and Community\n\n- Notes: XVault's own note editor, so you don't need Obsidian. Folder tree, search, live preview, type [[ to link a note, backlinks, outline, today's note. Saves by itself, never overwrites a note Claude just changed, rename updates every link, delete goes to .trash.\n- A cooler graph: glowing notes, links that light up and flow toward the note you pick, a pulsing ring and a depth grid. Edit any note from the graph.\n- Prompts: copy-ready prompts, including the Claude + Obsidian for Roblox vault prompt, XVault versions for Roblox and code, and study a reference, continue, save and save tokens.\n- Every new game or project gets a \"00 Start Here\" set: Start Here, Game or Project Idea, Bugs, Changelog, Systems/Features, Scripts/Code Map and References, with rules for studying every reference you send. Plus an Inbox note.\n- Plugins: one-click install of token-saving Claude Code add-ons (Ponytail, context-mode, CodeBurn) with honest notes, and a link to RTK.\n- Community: announcements, live chat rooms, suggestions with votes, and vaults: share yours (private checkpoints and secrets left out), download ones others shared, or find premade vaults on GitHub.\n- Clearer README for both builders.",
+  "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.6.0_x64-setup.exe",
+  "sha256": "20E5E3872F68D40BEA05A018580A2E4C50A6306391A00F5582794F856E589D46",
   "history": [
+    {
+      "version": "0.6.0",
+      "date": "2026-12-08",
+      "notes": "XVault 0.6.0: Notes, Prompts, Plugins and Community\n\n- Notes: XVault's own note editor, so you don't need Obsidian. Folder tree, search, live preview, type [[ to link a note, backlinks, outline, today's note. Saves by itself, never overwrites a note Claude just changed, rename updates every link, delete goes to .trash.\n- A cooler graph: glowing notes, links that light up and flow toward the note you pick, a pulsing ring and a depth grid. Edit any note from the graph.\n- Prompts: copy-ready prompts, including the Claude + Obsidian for Roblox vault prompt, XVault versions for Roblox and code, and study a reference, continue, save and save tokens.\n- Every new game or project gets a \"00 Start Here\" set: Start Here, Game or Project Idea, Bugs, Changelog, Systems/Features, Scripts/Code Map and References, with rules for studying every reference you send. Plus an Inbox note.\n- Plugins: one-click install of token-saving Claude Code add-ons (Ponytail, context-mode, CodeBurn) with honest notes, and a link to RTK.\n- Community: announcements, live chat rooms, suggestions with votes, and vaults: share yours (private checkpoints and secrets left out), download ones others shared, or find premade vaults on GitHub.\n- Clearer README for both builders.",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.6.0_x64-setup.exe",
+      "sha256": "20E5E3872F68D40BEA05A018580A2E4C50A6306391A00F5582794F856E589D46"
+    },
     {
       "version": "0.5.1",
       "date": "2026-12-08",
       "notes": "XVault 0.5.1\n\n- Make my vault is now on the Settings page too, so you can build a ready-made vault right where you pick your folders.\n- Free vault templates on GitHub: download the Game Vault or Code Vault zip and use it with or without the app.\n- Clearer folder hints in Settings.",
-      "installer": "https://github.com/XotiicTechStudio/XVault/raw/main/downloads/XVault_0.5.1_x64-setup.exe",
+      "installer": "https://github.com/XotiicTechStudio/XVault/raw/f1878a83ca81f01c6350ce4c619b901b902fe1b2/downloads/XVault_0.5.1_x64-setup.exe",
       "sha256": "2D7ACC91C0F9D8AE76AAD27423FDFDB596A740B3D7053BB86E97C1C146B80F50"
     },
     {
