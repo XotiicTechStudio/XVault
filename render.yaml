@@ -1,0 +1,15 @@
+# Render Blueprint for the XVault Community server (free plan).
+services:
+  - type: web
+    name: xvault-community
+    runtime: node
+    plan: free
+    rootDir: community/server
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
